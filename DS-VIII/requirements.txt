@@ -1,0 +1,12 @@
+# Dependencias del servicio (PC). Instalar con: pip install -r requirements.txt
+
+# Integrante 4 · servicio/puente.py (HiveMQ Cloud y Adafruit IO por MQTT)
+paho-mqtt>=2.0,<3
+python-dotenv>=1.0
+
+# Integrante 3 · servicio/almacenamiento.py usa sqlite3 (biblioteca estándar, sin instalación)
+
+# --- Firmware (MicroPython en la Pico W / Wokwi) ---
+# No se instalan con pip. En Wokwi se declaran en libraries.txt:
+#   umqtt.simple    -> firmware/mqtt_cliente.py (Integrante 4)
+# El resto de módulos (machine, network, dht, asyncio, json) vienen con MicroPython.
